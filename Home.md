@@ -29,3 +29,9 @@
 1. Тхай
 2. Ле
 3. Май
+
+## Документация проекта
+
+Документация проекта хранится в репозитории Docs.
+
+[Познакомиться с командой](https://github.com/software-engineering-cuong/Docs/blob/main/Our-team.md)
